@@ -4,7 +4,7 @@ A C utility for inspecting and reconstructing IEEE 754 `double` floating-point v
 ---
 ## SUMMARY
 
-A C program designed to inspect and provide a deeper understanding of IEEE 754 `double` floating-point representation. 
+A C or C++ program designed to inspect and provide a deeper understanding of IEEE 754 `double` floating-point representation. 
 Using raw memory access and bitwise operations, it decodes the sign, exponent, and mantissa fields defined by the IEEE 754 standard.
 The program identifies special cases by classifying each value as **normal**, **subnormal**, **zero**, **infinity**, or **NaN**.
 Based on classification, DD follows the appropriate reconstruction algorithm to manually rebuild the floating-point value, demonstrating how the original Double is represented and interpreted by the compiler.
