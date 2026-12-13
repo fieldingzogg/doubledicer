@@ -60,9 +60,9 @@ double reconstructdoub(SEM a){
     
         if(numbertype == 0){
         
-            double subm = (double)a.z/(pow(2,52) + 1.0);
+            double subm = (double)a.z/(pow(2,52));
         
-            double subnorm = ((subm) * (pow(2, exponent))) * -1.0;
+            double subnorm = ((subm) * (pow(2, -1022))) * -1.0;
             
             printf(" this is a subnomral double, of value %e \n", subnorm);
         
@@ -72,7 +72,7 @@ double reconstructdoub(SEM a){
          if(numbertype == 1){
            
            printf("we have a NaN ! \n");
-            return 0;
+            return NAN;
         }
     
         if(numbertype == 2) {
@@ -85,7 +85,7 @@ double reconstructdoub(SEM a){
             
             printf("we have a - inf \n");
             
-            return 0;
+            return -INFINITY;
         }
         return 0;    
     }
@@ -105,7 +105,7 @@ double reconstructdoub(SEM a){
     
         if(numbertype == 0){
         
-            double subm = (double)a.z/(pow(2,52) + 1.0);
+            double subm = (double)a.z/(pow(2,52));
         
             double subnorm = (subm) * (pow(2,-1022));
         
@@ -118,7 +118,7 @@ double reconstructdoub(SEM a){
              
             printf("we have a NaN ! \n");
            
-            return 0;
+            return NAN;
         }
     
         if(numbertype == 2) {
@@ -132,7 +132,7 @@ double reconstructdoub(SEM a){
             
             printf("we have a + inf \n");
             
-            return 0;
+            return INFINITY;
         }
         return -25;
     }
