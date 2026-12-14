@@ -14,12 +14,6 @@ I'm writing the same project in several languages so I can learn each one throug
 
 ---
 
-## Example output (C version)
-
-https://github.com/user-attachments/assets/5f740430-ec48-4d00-90bd-cbcbec45cb38
-
----
-
 ## C version
 
 Build and run from the repo root:
