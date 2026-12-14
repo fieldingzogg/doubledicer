@@ -1,6 +1,6 @@
 /* Round-trip test for reconstructdoub(): every value must rebuild to the exact same bits.
  * Build and run from the repo root:
- *   gcc -std=c11 tests/test_reconstruct.c -o test_reconstruct -lm && ./test_reconstruct
+ *   gcc -std=c11 c/tests/test_reconstruct.c -o test_reconstruct -lm && ./test_reconstruct
  */
 #include <stdio.h>
 #include <math.h>
